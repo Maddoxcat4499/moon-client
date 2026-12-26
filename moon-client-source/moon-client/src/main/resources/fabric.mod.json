@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "moonclient",
+  "version": "${version}",
+  "name": "Moon Client",
+  "description": "Smooth, human-style schematic autobuilder for singleplayer worlds.",
+  "icon": "assets/moonclient/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["moon.MoonClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
